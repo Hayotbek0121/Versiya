@@ -1,1 +1,3 @@
-# Versiya
+## Versiya
+### Version
+# Versiyalarni boshqarish
